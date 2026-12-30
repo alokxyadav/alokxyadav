@@ -1,8 +1,8 @@
 
-## 🔒 Private Repositories
-*Most of my core projects and active development work are maintained in private repositories.*
+##  Private Repositories
+*Most of my projects and active development work are maintained in private repositories.*
 
-# 💫 About Me:
+# About Me:
 🎓 B.Tech in Computer Science & Engineering @ IIIT Manipur  
 💻 Passionate about Software Development, AI, and Automation  
 🚀 Founder @ Azeel Technologies  
